@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bio-Data</title>
+<style>
+  /* Reset and base styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    background: #f5f8fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  /* Container */
+  .biodata-container {
+    max-width: 700px;
+    background: white;
+    margin: 30px auto;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  }
+
+  /* Heading */
+  .biodata-container h1 {
+    text-align: center;
+    color: #005f73;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+  }
+
+  /* Section titles */
+  .section-title {
+    color: #0a9396;
+    font-size: 20px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #94d2bd;
+    padding-bottom: 5px;
+  }
+
+  /* Bio info list */
+  .info-list {
+    list-style: none;
+    margin-bottom: 30px;
+  }
+
+  .info-list li {
+    padding: 8px 0;
+    font-size: 16px;
+  }
+
+  .info-list li span {
+    font-weight: 600;
+    color: #005f73;
+    width: 140px;
+    display: inline-block;
+  }
+
+  /* Skills as badges */
+  .skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .skill-badge {
+    background: #0a9396;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* Education Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+  }
+
+  th, td {
+    border: 1px solid #94d2bd;
+    padding: 10px 12px;
+    text-align: left;
+  }
+
+  th {
+    background-color: #94d2bd;
+    color: #001219;
+  }
+
+  /* Footer note */
+  .footer-note {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    margin-top: 20px;
+    font-style: italic;
+  }
+
+  /* Responsive */
+  @media(max-width: 480px) {
+    .biodata-container {
+      padding: 20px;
+    }
+    .info-list li span {
+      display: block;
+      margin-bottom: 4px;
+      width: auto;
+    }
+    .skills-list {
+      justify-content: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="biodata-container">
+  <h1>Bio-Data</h1>
+
+  <!-- Personal Details -->
+  <div>
+    <h2 class="section-title">Personal Details</h2>
+    <ul class="info-list">
+      <li><span>Name:</span> ELAVARASAN S</li>
+      <li><span>Date of Birth:</span> 1st July 2004</li>
+      <li><span>Gender:</span> Male</li>
+      <li><span>Nationality:</span> Indian</li>
+      <li><span>Marital Status:</span> Single</li>
+      <li><span>Contact:</span> +91 9578396163</li>
+      <li><span>Email:</span> elavarasan@gmail.com</li>
+      <li><span>Address:</span> Attayampatty, Salem, India</li>
+    </ul>
+  </div>
+
+  <!-- Educational Qualification -->
+  <div>
+    <h2 class="section-title">Educational Qualification</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Degree</th>
+          <th>Institution</th>
+          <th>Year</th>
+          <th>Percentage / CGPA</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bachelor of Computer Science</td>
+          <td>Periyar University</td>
+          <td>2024</td>
+          <td>8.3 CGPA</td>
+        </tr>
+        <tr>
+          <td>Higher Secondary</td>
+          <td>Central Board of Secondary Education</td>
+          <td>2021</td>
+          <td>89%</td>
+        </tr>
+        <tr>
+          <td>Secondary School</td>
+          <td>Central Board of Secondary Education</td>
+          <td>2019</td>
+          <td>91%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Skills -->
+  <div>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-list">
+      <div class="skill-badge">HTML</div>
+      <div class="skill-badge">CSS</div>
+      <div class="skill-badge">JavaScript</div>
+      <div class="skill-badge">React</div>
+      <div class="skill-badge">Python</div>
+      <div class="skill-badge">SQL</div>
+    </div>
+  </div>
+
+  <!-- Declaration -->
+  <div style="margin-top: 40px; font-size: 16px;">
+    <p><strong>Declaration:</strong> I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+  </div>
+
+  <div class="footer-note">
+    © 2026 ELAVARASAN
+  </div>
+</div>
+
+</body>
+</html>
